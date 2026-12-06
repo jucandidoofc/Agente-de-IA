@@ -2,7 +2,7 @@
 
 [Meu-Primeiro-Agente-de-IA.json](./Meu-Primeiro-Agente-de-IA.json)
 
-Este projeto apresenta um **Agente de IA** desenvolvido no **n8n** com interface visual *No-Code*, disponibilizado por meio de um **link compartilhável na web** para interação com usuários e com registro automático das perguntas feitas em uma planilha do **Google Sheets**.
+Este projeto apresenta um **Agente de IA** desenvolvido no **n8n** com interface visual *No-Code*, disponibilizado por meio de um **link compartilhado na web** para interação com usuários e com registro automático das perguntas feitas em uma planilha do **Google Sheets**.
 
 ## Visão Geral da Solução
 
