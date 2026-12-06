@@ -44,3 +44,8 @@ Este projeto apresenta um **Agente de IA** desenvolvido no **n8n** com interface
 2. Importe o arquivo `.json` do workflow correspondente a este fluxo no editor do n8n.
 3. Configure suas credenciais (como a chave da **Groq** e a autorização do **Google Sheets** com acesso à planilha de destino).
 4. Ative o fluxo e compartilhe o link do chat para testar as interações e conferir os registros na planilha.
+
+<img width="1919" height="564" alt="Captura de tela 2026-12-06 203809" src="https://github.com/user-attachments/assets/90c52ea9-fd38-4013-9256-be7a862282f0" />
+<img width="1919" height="780" alt="Captura de tela 2026-12-06 203737" src="https://github.com/user-attachments/assets/c3f79042-97c1-4a08-b5c4-e1a3ca02f856" />
+<img width="1916" height="593" alt="Captura de tela 2026-12-06 203712" src="https://github.com/user-attachments/assets/5fd1aa7e-dfde-46e3-ab00-ea770cc938bc" />
+<img width="767" height="941" alt="Captura de tela 2026-12-06 203616" src="https://github.com/user-attachments/assets/14f4f376-092c-486e-82b6-1edf01c41bf1" />
