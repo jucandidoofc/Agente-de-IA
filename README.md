@@ -29,7 +29,7 @@ Este projeto apresenta um **Agente de IA** desenvolvido no **n8n** com interface
 2. **Tratar os Campos de Entrada:** filtrar e renomear os dados recebidos (`id_conversa` e `mensagem`) para manter o fluxo limpo e parametrizado.
 3. **Configurar o Modelo e o Agente de IA:**
    - Configurar o modelo na **Groq**.
-   - Definir o **Prompt Padrão**: Você é um Super Agente de Suporte, seja educado, engraçado, didático e use emoji em suas respostas para torná-las humanizadas.
+   - Definir o **Prompt Padrão**: Você é um Super Agente que oferece Suporte, seja educado, engraçado, didático e use emoji em suas respostas para torná-las humanizadas.
    - Adicionar **memória** e **ferramentas**: memória simples do próprio N8N; ferramentas: calculadora e Wikipedia.
 4. **Registrar na Planilha:** conectar o *node* do **Google Sheets** para adicionar uma nova linha com os dados da interação.
 
